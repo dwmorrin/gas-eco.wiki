@@ -3,10 +3,6 @@ Google's obfuscation of the client-side JavaScript is great for security, but ha
 
 **Reminder: Remove all `console` and `debugger` statements before publishing the web app.**
 
-`debugger` is almost always more useful than littering the console with `console.log`, except in Apps Script you can't follow along with your source directly.
+`debugger` is almost always more useful than littering the console with `console.log`, except in Apps Script.  Occasionally I the browser will show me the source code as the debugger runs, but all too often you can't follow along with your source directly.  (If anyone knows the rules for how to make the source code always appear, please let me know!)
 
-However, as soon as you hit the first `debugger` statement, all your global variables will leak to the console, which can be super handy.
-
-For this particular project, that means you can access things like `app.cache` and dump that to the console whenever you feel like, without having to use `console.log`.
-
-Place `debugger` right at the top of `js/Init.html`.
+Typically you will just have to liberally apply `console.log` debugging statements to trace a program.
